@@ -120,7 +120,3 @@ Profissional de TI atuando como Arquiteto de Sistemas e Desenvolvedor Full-Stack
 
 - **MBA em Gestão de Pessoas (RH)** — Faculdade Focus (2024 – 2025)
 - **Análise e Desenvolvimento de Sistemas** — Centro Universitário UniFatecie (2022 – 2024)
-
-## GitHub Stats
-
-![Lucas's GitHub stats](https://github-readme-stats.vercel.app/api?username=lucasmoraesreis&show_icons=true&theme=dark)
