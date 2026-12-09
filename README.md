@@ -1,19 +1,43 @@
 # Lucas Reis
 
-Operação de autopeças no Tiny ERP • Padronização de catálogos automotivos • IA aplicada a marketplaces
+**Systems Analyst @ Duralex Sistemas | ADS Student @ UniFatecie | Developer**
 
-## Sobre
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 
-Administro uma operação de autopeças e trabalho na padronização técnica do catálogo: títulos e descrições validados contra o catálogo oficial do fabricante (Mahle / Metal Leve e outros), medidas reais em mm, compatibilidade e anos ano a ano, com dry-run e validação antes de qualquer gravação no ERP.
+## About
 
-Também construo o treino de IA que aprende essas regras e gera anúncios dentro do padrão — para o Mercado Livre e para o Tiny.
+Systems analyst with 4+ years supporting educational software in public management at Duralex Sistemas (Cuiabá, MT), and an Analysis and Systems Development student at UniFatecie. I build side projects that solve real problems with code: data validation, ML applied to catalogs, automation, and study tools — this GitHub is where those chapters live.
 
-## Projetos
+## Featured Projects
 
-- **Central de Catálogos** — portal FastAPI de monitoramento e correção de catálogos automotivos, com sugestões de IA, sincronização com Tiny/Olist e vigia de disponibilidade (Hugging Face Space).
-- **Treinamento IA — Tiny ERP + Mercado Livre** — notebook Python de machine learning (34 células): classificador de conformidade, gerador de títulos (ML 200 caracteres / Tiny 120), Hard Gates de validação, treino interativo e atualização contínua das regras do Mercado Livre. Treino e execuções no [Kaggle](https://www.kaggle.com/lucasreis1).
-- **Keep Alive — HF Space** — workflow de monitoramento da saúde do Space com GitHub Actions.
+- **Central de Catálogos** — FastAPI portal that monitors and corrects product catalogs with AI suggestions, ERP sync, and an availability watchdog. Python, FastAPI, Docker, GitHub Actions.
+- **AI Training — Tiny ERP + Mercado Livre** — Machine learning notebook (34 cells) that learns standardization rules and generates compliant listings: conformance classifier, title generator (ML 200 chars / Tiny 120), hard-gate validation, interactive training, and continuous rule updates.
+- **Sistema Anytime** — Full-stack platform for Brazilian public exam questions: PDF ingestion pipeline, AI-powered processing with Gemini, and search by exam board, exam, subject, and topic. FastAPI backend, React frontend, PostgreSQL with pgvector.
+- **Keep Alive — HF Space** — GitHub Actions workflow monitoring the health of a Hugging Face Space.
 
-## Stack
+## Engineering Principles
 
-Python • FastAPI • scikit-learn • pandas • Docker • Tiny ERP / Olist • Mercado Livre • Kaggle • Hugging Face • GitHub Actions
+- Verify against the official source before trusting any data point.
+- Dry-run everything; never write to production without review.
+- Automate the repetitive; keep humans in the loop for decisions.
+
+## Tech Stack
+
+Python • FastAPI • scikit-learn • pandas • JavaScript • Docker • GitHub Actions • Hugging Face • Tiny ERP / Olist • Mercado Livre
+
+## Highlights
+
+- 4+ years as a systems analyst in public management software.
+- Catalog of 14,000+ products in Tiny ERP, with 184 items standardized through validated dry-runs.
+- ML training pipeline running end-to-end with zero errors, from data loading to model export.
+
+## GitHub Stats
+
+![Lucas's GitHub stats](https://github-readme-stats.vercel.app/api?username=lucasmoraesreis&show_icons=true&theme=dark)
