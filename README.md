@@ -1,6 +1,6 @@
 # Lucas Reis
 
-**Systems Analyst @ Duralex Sistemas | ADS Student @ UniFatecie | Developer**
+**Software Developer | AI & Data | Systems & Automation**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
@@ -13,7 +13,7 @@
 
 ## About
 
-Systems analyst with 4+ years supporting educational software in public management at Duralex Sistemas (Cuiabá, MT), and an Analysis and Systems Development student at UniFatecie. I build side projects that solve real problems with code: data validation, ML applied to catalogs, automation, and study tools — this GitHub is where those chapters live.
+Software developer and Analysis and Systems Development graduate (UniFatecie, 2024). I build projects that solve real problems with code: data validation, ML applied to catalogs, automation, and study tools — this GitHub is where those chapters live.
 
 ## Featured Projects
 
@@ -34,7 +34,7 @@ Python • FastAPI • scikit-learn • pandas • JavaScript • Docker • Git
 
 ## Highlights
 
-- 4+ years as a systems analyst in public management software.
+- Analysis and Systems Development graduate (UniFatecie, 2024).
 - Catalog of 14,000+ products in Tiny ERP, with 184 items standardized through validated dry-runs.
 - ML training pipeline running end-to-end with zero errors, from data loading to model export.
 
